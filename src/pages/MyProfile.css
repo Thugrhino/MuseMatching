@@ -1,0 +1,126 @@
+.profile-container {
+  min-height: 100vh;
+  background: url('../assets/ProfilePageBackground.jpg') no-repeat center center fixed;
+  background-size: cover;
+  overflow-y: auto; /* Ensure vertical scrolling */
+  overflow-x: hidden; /* Prevent unwanted horizontal scrolling */
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* Ensures stacking layout */
+}
+
+/* Ensure the body and html can scroll */
+html, body {
+  height: 100%;
+  overflow-y: auto; /* Allow scrolling */
+  margin: 0; /* Remove default margin */
+  padding: 0;
+}
+
+/* Ensure the profile card doesn't restrict scrolling */
+.profile-card {
+  width: 80%;
+  max-width: 900px;
+  background: rgba(237, 234, 234, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden; /* Prevent any internal scroll issue */
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.profile-img-label {
+  cursor: pointer;
+}
+
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.name-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.name-input {
+  font-size: 18px;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+.remove-profile-btn {
+  background: red;
+  color: white;
+  padding: 5px;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.left, .right {
+  width: 48%;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+select {
+  color: red;
+}
+
+.bio-section {
+  margin-top: 20px;
+}
+
+textarea {
+  width: 100%;
+  height: 80px;
+}
+
+.edit-btn {
+  width: 100%;
+  padding: 10px;
+  background: #8a4bfc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #6c39c8;
+}

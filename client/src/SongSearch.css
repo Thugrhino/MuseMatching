@@ -1,0 +1,103 @@
+
+body {
+    background-image: url('C:\Users\sambi\Desktop\MuseMatching\client\public\images\virtual-relationships-online-dating-cartoon-illustration_1284-58111.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  
+
+.song-search {
+    text-align: center;
+    padding: 50px 20px;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+  }
+  
+  .song-search h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #444;
+  }
+  
+  .song-search form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+  
+  .song-search input[type="text"] {
+    padding: 10px 15px;
+    width: 300px;
+    border: 1px solid #ee9898;
+    border-radius: 20px;
+    outline: none;
+    transition: box-shadow 0.3s;
+  }
+  
+  .song-search input[type="text"]:focus {
+    box-shadow: 0 0 8px rgba(238, 9, 135, 0.897);
+  }
+  
+  .song-search button {
+    padding: 8px 20px; 
+    border: none;
+    border-radius: 20px;
+    background-color: #f38495;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 0.9rem;
+  }
+  
+  .song-search button:hover {
+    background-color: #f7657b;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .song-results {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .song-results li {
+    display: flex;
+    align-items: center;
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .song-results li:hover {
+    background: #f0f8ff;
+  }
+  
+  .song-results img {
+    border-radius: 5px;
+    margin-right: 15px;
+    width: 50px;
+    height: 50px;
+  }
+  
+  .song-results div {
+    text-align: left;
+  }
+  
+  .song-results strong {
+    color: #333;
+    font-size: 1.1rem;
+    display: block;
+  }
+  
+  .song-results div span {
+    color: #777;
+    font-size: 0.9rem;
+  }

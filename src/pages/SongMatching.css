@@ -1,0 +1,79 @@
+.song-matching {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .song-search-input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 16px;
+  }
+  
+  .search-btn {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 5px;
+  }
+  
+  .search-btn:hover {
+    background-color: #055ab4;
+  }
+
+  .song-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    max-height: 200px; /* Limit height for better UI */
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+  }
+  
+  .song-item {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    background: #f9f9f9;
+    margin: 3px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 14px; /* Make text smaller */
+  }
+  
+  .song-item:hover {
+    background: #e0e0e0;
+  }
+  
+  .song-image {
+    width: 40px; /* Reduce image size */
+    height: 40px;
+    margin-right: 8px;
+    border-radius: 5px;
+  }
+  
+  .selected-song {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    background: #f3f3f3;
+    font-size: 16px;
+  }
+  
+  .selected-song img {
+    width: 60px; /* Adjust selected song image size */
+    height: 60px;
+    border-radius: 10px;
+  }
+
+

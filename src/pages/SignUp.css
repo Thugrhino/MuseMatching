@@ -1,0 +1,141 @@
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../assets/LoginSignupPageBackground.jpg') no-repeat center center/cover;
+    animation: bgAnimation 10s infinite alternate;
+    overflow: hidden;
+  }
+  
+
+  @keyframes bgAnimation {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+  .signup-box {
+    background: rgba(255, 255, 255, 0.1); /* Transparent effect */
+    border-radius: 2rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    backdrop-filter: blur(65px); /* Glassmorphism effect */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
+  }
+  
+  .signup-title {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .input-group {
+    position: relative;
+    margin-bottom: 30px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    background: transparent;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .input-group input:focus {
+    border-bottom: 2px solid #ff5e57;
+  }
+  
+  .input-group label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #999;
+    pointer-events: none;
+    transition: all 0.3s;
+  }
+  
+  .input-group input:focus + label,
+  .input-group input:not(:placeholder-shown) + label {
+    top: -15px;
+    font-size: 12px;
+    color: #ff5e57;
+  }
+  
+  .signup-btn {
+    background-color: #FF5864;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .signup-btn:hover {
+    background-color: #e04c4a;
+  }
+  
+  .login-link {
+    margin-top: 15px;
+    color: #d6d5d5;
+  }
+  
+  .login-link span {
+    color: #313efb;
+    cursor: pointer;
+  }
+  
+  .login-link span:hover {
+    text-decoration: underline;
+    color: #5c67f9;
+  }
+  
+  .separator {
+    text-align: center;
+    margin: 15px 0;
+    font-size: 14px;
+    font-weight:normal;
+    color: #f6f6f6;
+  }
+  
+  .social-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .google-btn,
+  .facebook-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .google-btn {
+    background-color: #fafafa;
+    color: rgb(3, 3, 3);
+  }
+  
+  .google-btn:hover {
+    background-color: #d0cccc;
+  }
+  
+  .facebook-btn {
+    background-color: #1d79f3;
+    color: white;
+  }
+  
+  .facebook-btn:hover {
+    background-color: #145dbf;
+  }
+  

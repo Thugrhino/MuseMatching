@@ -1,0 +1,124 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('../assets/LoginSignupPageBackground.jpg') no-repeat center center/cover;
+    animation: bgAnimation 10s infinite alternate;
+    overflow: hidden;
+    
+}
+
+@keyframes bgAnimation {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.1); /* Transparent effect */
+    padding: 2rem;
+    border-radius: 2rem;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    backdrop-filter: blur(65px); /* Glassmorphism effect */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
+}
+
+.login-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    transition: all 0.3s;
+    background: transparent;
+    z-index: 1;
+}
+
+.input-group input:focus {
+    border-color: #764ba2;
+    box-shadow: 0 0 5px rgba(118, 75, 162, 0.5);
+    outline: none;
+}
+
+.input-group label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    pointer-events: none;
+    color: #aaa;
+    transition: all 0.3s;
+    background:transparent;
+    padding: 0 5px;
+    z-index: 2;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 10px;
+    font-size: 0.75rem;
+    color: #764ba2;
+    
+    z-index: 2;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #FF5864;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 1rem;
+}
+
+.login-btn:hover {
+    background-color: #e74c3c;
+}
+
+.signup-link {
+    margin-top: 1rem;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.signup-link span {
+    font-weight: normal;
+    
+    color: #313efb;
+}
+.signup-link span:hover {
+    text-decoration: underline;
+    color: #5c67f9;
+}
+
+.forgot-password {
+    margin-top: 0.5rem;
+    color: #f9f9f9;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+  }
+  
+  .forgot-password span:hover {
+    color: #f8816ffc;
+    text-decoration: underline;
+  }
+  

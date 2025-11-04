@@ -1,0 +1,192 @@
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    background-image: url('../assets/DashboardBackground.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.sidebar {
+    width: 100px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: white;
+    transition: width 0.3s ease-in-out;
+    position: relative;
+}
+
+.sidebar.collapsed {
+    width: 50px;
+}
+
+.profile-section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.welcome-message {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    white-space: nowrap;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.sidebar.collapsed .welcome-message {
+    opacity: 0;
+}
+
+.nav-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-menu ul li {
+    margin: 20px 0;
+    color: white;
+    cursor: pointer;
+    font-size: 24px;
+    transition: transform 0.2s ease-in-out;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-menu ul li:hover {
+    transform: scale(1.1);
+}
+
+/* Tooltip styling */
+.nav-menu ul li::after {
+    content: attr(title);
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    top: 50%;
+    left: 120%;
+    white-space: nowrap;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+    pointer-events: none;
+}
+
+.nav-menu ul li:hover::after {
+    opacity: 1;
+    transform: scale(1.1);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    transform: translateY(-50%) scale(1);
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 40px;
+}
+
+.content-section {
+    text-align: center;
+}
+
+.toggle-btn {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: #FF416C;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* Matches sliding from the left */
+.matches-container {
+    position: absolute;
+    top: 100px;  /* Adjust as needed */
+    left: 20px;  /* Placed close to the Match button */
+    width: 250px;  /* Fixed width for the match list */
+    height: calc(100vh - 120px);  /* Height of the container */
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    overflow-y: auto;
+    transform: translateX(-100%);  /* Start hidden */
+    transition: transform 0.5s ease-in-out;
+}
+
+.matches-container.show {
+    transform: translateX(0);  /* Slide into view */
+}
+
+.match-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: transform 0.3s ease-in-out;
+}
+
+.match-item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.match-item p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+.match-item:hover {
+    transform: translateY(-5px);
+}
+
+.match-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Match button to trigger the sliding effect */
+.match-button {
+    position: absolute;
+    top: 20px;
+    left: 130px;  /* Positioned near the sidebar or any other position */
+    background-color: #FF416C;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.match-button:hover {
+    background-color: #FF6188;
+}
